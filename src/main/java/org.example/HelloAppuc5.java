@@ -22,5 +22,4 @@ public class HelloAppuc5 {
             System.out.println("Hello, " + nameBuilder.toString());
         }
     }
-}public class HelloAppuc5 {
 }
